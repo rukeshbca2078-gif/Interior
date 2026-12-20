@@ -1,38 +1,53 @@
-import SectionHeading from './components/SectionHeading.jsx'
+
+import Contact from './components/Contact'
+import About from './components/About'
+import Navbar from './components/Navbar'
+import Projects from './components/Projects'
 
 function App() {
   return (
-    <main className="min-h-screen bg-[#F8F6F1] px-6 py-16 md:px-16">
+    <div className="min-h-screen bg-[#F8F6F1]">
 
-      <div className="max-w-6xl mx-auto">
+      <Navbar />
 
-        <p className="text-sm tracking-[0.3em] uppercase text-[#9B846B] mb-16">
-          Interior Design Portfolio
-        </p>
+      {/* Hero Section */}
+      <main
+        id="home"
+        className="min-h-[85vh] flex items-center justify-center"
+      >
+        <div className="text-center px-6">
 
-        <SectionHeading
-          eyebrow="Welcome to my portfolio"
-          title="Designing spaces. Creating experiences."
-          description="Explore a collection of thoughtfully designed interiors, where timeless aesthetics meet everyday functionality."
-        />
-
-        <div className="mt-12 bg-[#DED5C8] rounded-xl p-8 md:p-14">
-          <h2 className="text-2xl md:text-4xl mb-4">
-            Thoughtful design starts here.
-          </h2>
-
-          <p className="text-stone-600">
-            A personal collection of interior design projects.
+          <p className="text-sm tracking-[0.3em] uppercase text-[#9B846B] mb-5">
+            Interior Design Portfolio
           </p>
 
-          <button className="mt-8 bg-[#292720] text-white px-7 py-3 rounded-sm hover:bg-[#8C7966] transition">
-            Explore My Work
-          </button>
+          <h1 className="text-4xl md:text-7xl text-[#292720] max-w-4xl">
+            Designing spaces.
+            <br />
+            Creating experiences.
+          </h1>
+
+          <p className="mt-6 text-stone-500 max-w-xl mx-auto leading-7">
+            Thoughtfully designed interiors that combine elegance,
+            comfort and functionality.
+          </p>
+
+          <a
+            href="#projects"
+            className="inline-block mt-9 bg-[#292720] text-white px-8 py-4 hover:bg-[#8C7966] transition"
+          >
+            Explore My Projects
+          </a>
+
         </div>
+      </main>
 
-      </div>
+      {/* Featured Projects */}
+      <Projects />
+      <About />
+      <Contact />
 
-    </main>
+    </div>
   )
 }
 
